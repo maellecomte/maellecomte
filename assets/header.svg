@@ -57,7 +57,7 @@ h1 { font-size: 54px; font-weight: 700; letter-spacing: -1.6px; margin-top: 22px
       <div class="content">
         <div class="status in"><span class="dot"></span>Disponible pour des missions</div>
         <h1 class="in" style="animation-delay:.1s">Maël Lecomte</h1>
-        <div class="role muted in" style="animation-delay:.2s">Développeur web &amp; DevOps · Angers</div>
+        <div class="role muted in" style="animation-delay:.2s">Web designer · Angers et Maine-et-Loire</div>
         <div class="cmd mono muted in" style="animation-delay:.3s"><b>$</b> des outils simples, pour des métiers précis<span class="caret"></span></div>
       </div>
       <div class="term">

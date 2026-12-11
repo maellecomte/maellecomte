@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Maël Lecomte — Développeur web et DevOps, Angers" width="100%">
+  <img src="./assets/header.svg" alt="Maël Lecomte — Web designer, sites vitrines pour les pros d'Angers et du Maine-et-Loire" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://agence.mael-lecomte.fr">Site pro</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://mael-lecomte.fr">Portfolio</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/maellecomte">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://gitlab.com/maellecomte">GitLab</a>
+  <a href="https://mael-lecomte.fr">Site</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://mael-lecomte.fr/work">Réalisations</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/maellecomte">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://gitlab.com/maellecomte">GitLab</a>
 </p>
 
 <br>
 
-Je conçois des outils numériques pour des métiers précis et je les mets moi-même en production.
+Web designer : je crée des sites vitrines pour les artisans, commerces et petites entreprises d'Angers et du Maine-et-Loire, et je les mets en ligne moi-même. Je fais aussi des applications métier et de l'automatisation.
 
 En BTS SIO option SLAM à My Digital School Angers, je suis en alternance chez Anjou Acheminement / Transport France Alliance : j'y développe les applications métier, je les déploie sur les serveurs de l'entreprise, j'administre le serveur et je sécurise les accès.
 
-En indépendant, sous le nom **Maël Lecomte** : automatisation Excel et Outlook, applications web métier, sites vitrines, mise en ligne et maintenance.
+En indépendant, sous le nom **Maël Lecomte** : sites vitrines, applications web métier, automatisation Excel et Outlook. Réalisations et tarifs sur [mael-lecomte.fr](https://mael-lecomte.fr).
 
 <br>
 
@@ -23,7 +23,7 @@ En indépendant, sous le nom **Maël Lecomte** : automatisation Excel et Outlook
   <img src="./assets/projet-badgeuse.svg" alt="Badgeuse chauffeurs" width="49%">
 </p>
 <p>
-  <a href="https://agence.mael-lecomte.fr/relance-clients"><img src="./assets/projet-relance-clients.svg" alt="Relance Clients" width="49%"></a>
+  <a href="https://mael-lecomte.fr/work"><img src="./assets/projet-relance-clients.svg" alt="Relance Clients" width="49%"></a>
   <a href="https://informateck.fr"><img src="./assets/projet-informateck.svg" alt="Informateck" width="49%"></a>
 </p>
 <p>
@@ -45,5 +45,5 @@ En indépendant, sous le nom **Maël Lecomte** : automatisation Excel et Outlook
 <br>
 
 <p align="center">
-  <sub>Un besoin, une question ? Écris-moi depuis <a href="https://agence.mael-lecomte.fr">agence.mael-lecomte.fr</a> ou sur <a href="https://www.linkedin.com/in/maellecomte">LinkedIn</a>.</sub>
+  <sub>Un besoin, une question ? Écris-moi à <a href="mailto:contact@mael-lecomte.fr">contact@mael-lecomte.fr</a>, depuis <a href="https://mael-lecomte.fr/contact">mael-lecomte.fr</a> ou sur <a href="https://www.linkedin.com/in/maellecomte">LinkedIn</a>.</sub>
 </p>
