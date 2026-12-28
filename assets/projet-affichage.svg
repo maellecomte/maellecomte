@@ -9,16 +9,16 @@
 .mono { font-family: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace; }
 .tag { display: inline-block; font: 500 11.5px ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace; color: #59636e; border: 1px solid #d0d7de;
   border-radius: 6px; padding: 3px 7px; margin: 0 4px 4px 0; }
-.dot { width: 7px; height: 7px; border-radius: 50%; background: #1a7f37; display: inline-block;
-  box-shadow: 0 0 0 0 rgba(26,127,55,.5); animation: pulse 2.2s ease-out infinite; }
-@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(26,127,55,.45); } 70% { box-shadow: 0 0 0 7px rgba(26,127,55,0); } 100% { box-shadow: 0 0 0 0 rgba(26,127,55,0); } }
+.dot { width: 7px; height: 7px; border-radius: 50%; background: #1b5a43; display: inline-block;
+  box-shadow: 0 0 0 0 rgba(27,90,67,.5); animation: pulse 2.2s ease-out infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(27,90,67,.45); } 70% { box-shadow: 0 0 0 7px rgba(27,90,67,0); } 100% { box-shadow: 0 0 0 0 rgba(27,90,67,0); } }
 @keyframes up { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 .in { animation: up .7s ease-out both; }
 @media (prefers-color-scheme: dark) {
   .wrap { background: #0d1117; color: #f0f6fc; border-color: #30363d; }
   .muted { color: #9198a1; }
   .tag { color: #9198a1; border-color: #30363d; }
-  .dot { background: #3fb950; }
+  .dot { background: #7fc4a5; }
 }
 
 .card { padding: 22px 24px; height: 100%; display: flex; flex-direction: column; }
@@ -31,9 +31,9 @@ p { font-size: 13.5px; line-height: 1.5; margin-top: 8px; flex: 1; }
 </style>
 
       <div class="card">
-        <div class="top"><span class="muted">Transport France Alliance</span><span class="state"><span class="dot"></span>En service</span></div>
-        <h2>Affichage dynamique </h2>
-        <p class="muted">Plannings, consignes et annonces diffusés sur les télévisions et les Raspberry Pi des dépôts. Écrans appairés par un code à six chiffres.</p>
+        <div class="top"><span class="muted">Alternance · Transport France Alliance</span><span class="state"><span class="dot"></span>En service</span></div>
+        <h2>Affichage dynamique <span class="arrow muted">↗</span></h2>
+        <p class="muted">Plannings, consignes et annonces sur les télés des dépôts. Un écran s&#x27;ajoute avec un code à six chiffres, et continue même sans réseau.</p>
         <div class="tags"><span class="tag">Symfony</span><span class="tag">Twig</span><span class="tag">SQLite</span><span class="tag">Docker</span></div>
       </div>
 

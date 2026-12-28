@@ -1,49 +1,44 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Maël Lecomte — Web designer, sites vitrines pour les pros d'Angers et du Maine-et-Loire" width="100%">
+  <a href="https://mael-lecomte.fr"><img src="./assets/header.svg" alt="Maël Lecomte. Sites, boutiques en ligne et applications métier, Angers et Maine-et-Loire." width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://mael-lecomte.fr">Site</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://mael-lecomte.fr/work">Réalisations</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/maellecomte">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://gitlab.com/maellecomte">GitLab</a>
+  <a href="https://mael-lecomte.fr">Site</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://mael-lecomte.fr/work">Réalisations</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://bts.mael-lecomte.fr">Portfolio BTS</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://www.linkedin.com/in/maellecomte">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://gitlab.com/maellecomte">GitLab</a>
 </p>
 
 <br>
 
-Web designer : je crée des sites vitrines pour les artisans, commerces et petites entreprises d'Angers et du Maine-et-Loire, et je les mets en ligne moi-même. Je fais aussi des applications métier et de l'automatisation.
+Je crée des sites et des boutiques en ligne pour les artisans, les commerces et les PME d'Angers et du Maine-et-Loire. Je m'occupe de tout, du premier échange à la mise en ligne.
 
-En BTS SIO option SLAM à My Digital School Angers, je suis en alternance chez Anjou Acheminement / Transport France Alliance : j'y développe les applications métier, je les déploie sur les serveurs de l'entreprise, j'administre le serveur et je sécurise les accès.
-
-En indépendant, sous le nom **Maël Lecomte** : sites vitrines, applications web métier, automatisation Excel et Outlook. Réalisations et tarifs sur [mael-lecomte.fr](https://mael-lecomte.fr).
+La semaine, je suis développeur web en alternance chez Transport France Alliance. J'y construis des applications métier et je gère le serveur qui les fait tourner. Je prépare un BTS SIO option SLAM à My Digital School Angers, session 2027.
 
 <br>
 
 ### Projets
 
-<p>
-  <img src="./assets/projet-affichage.svg" alt="Affichage dynamique" width="49%">
-  <img src="./assets/projet-badgeuse.svg" alt="Badgeuse chauffeurs" width="49%">
-</p>
-<p>
-  <a href="https://mael-lecomte.fr/work"><img src="./assets/projet-relance-clients.svg" alt="Relance Clients" width="49%"></a>
-  <a href="https://informateck.fr"><img src="./assets/projet-informateck.svg" alt="Informateck" width="49%"></a>
-</p>
-<p>
-  <a href="https://mael-lecomte.fr"><img src="./assets/projet-portfolio.svg" alt="Portfolio" width="49%"></a>
+<p align="center">
+  <a href="https://informateck.fr"><img src="./assets/projet-informateck.svg" alt="Informateck, site et boutique d'un réparateur à Angers" width="410"></a>
+  <a href="https://mael-lecomte.fr/work/affichage-dynamique"><img src="./assets/projet-affichage.svg" alt="Affichage dynamique, les plannings sur les télés des dépôts" width="410"></a>
+  <a href="https://mael-lecomte.fr/work/badgeuse-chauffeurs"><img src="./assets/projet-badgeuse.svg" alt="Badgeuse chauffeurs, prises et fins de service" width="410"></a>
+  <a href="https://mael-lecomte.fr/work/relance-clients"><img src="./assets/projet-relance-clients.svg" alt="Relance Clients, un complément Excel pour la comptabilité" width="410"></a>
+  <a href="https://mael-lecomte.fr"><img src="./assets/projet-portfolio.svg" alt="mael-lecomte.fr, mon site" width="410"></a>
+  <a href="https://bts.mael-lecomte.fr"><img src="./assets/projet-portfolio-bts.svg" alt="Portfolio BTS, pour le jury" width="410"></a>
 </p>
 
 <br>
 
 ### Technologies
 
-<img src="./assets/stack.svg" alt="Symfony, PHP, React, C#, JavaScript, VBA, MariaDB, SQLite, Docker, Git, nginx, Linux, Windows Server, pfSense, Cloudflare, GLPI, Python" width="100%">
+<img src="./assets/stack.svg" alt="PHP, Symfony, JavaScript, TypeScript, React, C#, VBA, Framer, Shopify, MariaDB, SQLite, Docker, Git, nginx, Linux, Windows Server, pfSense, Cloudflare, GLPI, Python" width="100%">
 
 <br>
 
 ### Parcours
 
-<img src="./assets/parcours.svg" alt="Alternance chez Transport France Alliance, BTS SIO SLAM, Département de Maine-et-Loire, Bac pro Systèmes numériques, technicien de maintenance" width="100%">
+<img src="./assets/parcours.svg" alt="À mon compte à partir de janvier 2027. Alternance chez Transport France Alliance et BTS SIO SLAM, 2025 à 2027. Bac pro en alternance au Département de Maine-et-Loire, mention Bien, 2024 à 2025. Lycée pro Systèmes numériques, 2022 à 2024." width="100%">
 
 <br>
 
 <p align="center">
-  <sub>Un besoin, une question ? Écris-moi à <a href="mailto:contact@mael-lecomte.fr">contact@mael-lecomte.fr</a>, depuis <a href="https://mael-lecomte.fr/contact">mael-lecomte.fr</a> ou sur <a href="https://www.linkedin.com/in/maellecomte">LinkedIn</a>.</sub>
+  <sub>Un besoin, une question ? Écris-moi à <a href="mailto:contact@mael-lecomte.fr">contact@mael-lecomte.fr</a> ou <a href="https://mael-lecomte.fr/contact">réserve un appel</a>.</sub>
 </p>
